@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: redsta
+    env: python
+    plan: free
+    buildCommand: ./build.sh 
+    startCommand: gunicorn app:app
+    autoDeploy: true
+    region: oregon
+    branch: main
+

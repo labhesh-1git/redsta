@@ -1,0 +1,12 @@
+Flask
+praw
+Pillow
+openai
+python-dotenv
+gunicorn
+google-generativeai
+# trigger redeploy
+
+
+
+
